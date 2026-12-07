@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jelajah Gerak | Pembelajaran Fisika Kelas X</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="loginScreen" class="login-screen">
+      <div class="login-art">
+        <div class="orbit orbit1"></div>
+        <div class="orbit orbit2"></div>
+        <div class="hero-ball">●</div>
+        <div class="trajectory"></div>
+        <span class="float-tag tag-a">GLB</span
+        ><span class="float-tag tag-b">GLBB</span
+        ><span class="float-tag tag-c">v = s/t</span>
+        <p class="eyebrow">PEMBELAJARAN FISIKA INTERAKTIF · KELAS X SMA</p>
+        <h1>Jelajah Gerak</h1>
+        <p>Eksplorasi Gerak Lurus dan Gerak Parabola</p>
+        <small
+          >Dikembangkan oleh Indah Munawwarah Indra · Mahasiswa Pendidikan
+          Fisika</small
+        >
+      </div>
+      <div class="login-panel">
+        <div class="brand-mark">JG<span>.</span></div>
+        <h2>Selamat datang!</h2>
+        <p class="muted">Masuk untuk memulai pengalaman belajar fisika.</p>
+        <div class="role-switch">
+          <button class="role-btn active" data-role="student">
+            Masuk sebagai Peserta Didik
+          </button>
+          <button class="role-btn" data-role="teacher">
+            Masuk sebagai Guru
+          </button>
+        </div>
+        <form id="loginForm">
+          <label id="nameLabel">Nama lengkap</label
+          ><input id="loginName" placeholder="Masukkan nama lengkap" required />
+          <div id="classWrap">
+            <label>Kelas</label
+            ><input id="loginClass" placeholder="Contoh: X-1" required />
+          </div>
+          <div id="pinWrap" class="hidden">
+            <label>PIN akses guru</label
+            ><input
+              id="teacherPin"
+              type="password"
+              placeholder="Masukkan PIN akses guru"
+            />
+          </div>
+          <button class="btn primary full" type="submit">
+            Masuk ke Website <span>→</span>
+          </button>
+        </form>
+        <p class="tiny">
+          Akses guru menggunakan PIN yang diberikan pengelola pembelajaran.
+        </p>
+        <p id="loginError" class="error"></p>
+      </div>
+    </div>
+
+    <div id="app" class="app hidden">
+      <aside class="sidebar" id="sidebar">
+        <div class="side-brand">JELAJAH<span>GERAK</span></div>
+        <div class="user-mini">
+          <div class="avatar" id="avatar">M</div>
+          <div>
+            <b id="sideName">Murid</b><small id="sideRole">Peserta didik</small>
+          </div>
+        </div>
+        <nav id="navMenu">
+          <button class="nav-link active" data-page="home">
+            ⌂ <span>Beranda</span>
+          </button>
+          <button class="nav-link" data-page="diagnostic">
+            ◉ <span>Asesmen Diagnostik</span>
+          </button>
+          <div class="nav-caption">PEMBELAJARAN</div>
+          <div id="meetingNav"></div>
+          <button class="nav-link" data-page="summative">
+            ▣ <span>Asesmen Sumatif Akhir</span>
+          </button>
+          <button class="nav-link teacher-only hidden" data-page="teacher">
+            ▤ <span>Dashboard Guru</span>
+          </button>
+        </nav>
+        <button id="logoutBtn" class="logout">↪ Keluar</button>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <button id="menuToggle" class="menu-toggle">☰</button>
+          <div>
+            <span class="eyebrow">PLATFORM PEMBELAJARAN FISIKA</span
+            ><b id="pageHeading">Beranda</b>
+          </div>
+          <div class="top-user" id="topUser"></div>
+        </header>
+        <section id="pageContent" class="content"></section>
+        <footer>
+          Dikembangkan oleh <b>Indah Munawwarah Indra</b> · Jelajah Gerak ·
+          Fisika Kelas X SMA
+        </footer>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
